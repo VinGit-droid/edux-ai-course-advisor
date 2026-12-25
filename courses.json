@@ -1,0 +1,136 @@
+ 
+ [ {
+    "course_id": 101,
+    "name": "Python for Beginners",
+    "category": "Programming",
+    "level": "Beginner",
+    "duration": "6 weeks",
+    "prerequisites": "No prior programming experience required",
+    "description": "Learn Python fundamentals, variables, data types, loops, functions and basic programming."
+  },
+  {
+    "course_id": 102,
+    "name": "Advanced Python Programming",
+    "category": "Programming",
+    "level": "Advanced",
+    "duration": "8 weeks",
+    "prerequisites": "Basic Python knowledge",
+    "description": "Learn object-oriented programming, decorators, generators, exception handling and advanced Python concepts."
+  },
+  {
+    "course_id": 103,
+    "name": "Data Analysis with Python",
+    "category": "Data Science",
+    "level": "Intermediate",
+    "duration": "8 weeks",
+    "prerequisites": "Basic Python knowledge",
+    "description": "Learn data cleaning, analysis, Pandas, NumPy and data visualization."
+  },
+  {
+    "course_id": 104,
+    "name": "Machine Learning Fundamentals",
+    "category": "Artificial Intelligence",
+    "level": "Intermediate",
+    "duration": "10 weeks",
+    "prerequisites": "Python and basic statistics",
+    "description": "Introduction to supervised learning, unsupervised learning, regression, classification and model evaluation."
+  },
+  {
+    "course_id": 105,
+    "name": "Deep Learning Essentials",
+    "category": "Artificial Intelligence",
+    "level": "Advanced",
+    "duration": "10 weeks",
+    "prerequisites": "Python and machine learning fundamentals",
+    "description": "Learn neural networks, deep learning architectures, backpropagation and practical applications."
+  },
+  {
+    "course_id": 106,
+    "name": "Introduction to Artificial Intelligence",
+    "category": "Artificial Intelligence",
+    "level": "Beginner",
+    "duration": "5 weeks",
+    "prerequisites": "None",
+    "description": "Explore AI concepts, applications, intelligent systems and the fundamentals of machine learning."
+  },
+  {
+    "course_id": 107,
+    "name": "Business Analytics",
+    "category": "Business",
+    "level": "Beginner",
+    "duration": "6 weeks",
+    "prerequisites": "Basic computer knowledge",
+    "description": "Understand business data, analytical thinking, business intelligence and data-driven decision-making."
+  },
+  {
+    "course_id": 108,
+    "name": "SQL and Database Management",
+    "category": "Programming",
+    "level": "Beginner",
+    "duration": "5 weeks",
+    "prerequisites": "None",
+    "description": "Learn relational databases, SQL queries, joins, filtering, aggregation and database concepts."
+  },
+  {
+    "course_id": 109,
+    "name": "Statistics for Data Science",
+    "category": "Data Science",
+    "level": "Beginner",
+    "duration": "6 weeks",
+    "prerequisites": "Basic mathematics",
+    "description": "Learn descriptive statistics, probability, distributions, hypothesis testing and statistical reasoning."
+  },
+  {
+    "course_id": 110,
+    "name": "Data Visualization with Python",
+    "category": "Data Science",
+    "level": "Intermediate",
+    "duration": "5 weeks",
+    "prerequisites": "Basic Python knowledge",
+    "description": "Learn to create meaningful charts, graphs and visual reports using Python visualization libraries."
+  },
+  {
+    "course_id": 111,
+    "name": "Web Development Fundamentals",
+    "category": "Web Development",
+    "level": "Beginner",
+    "duration": "8 weeks",
+    "prerequisites": "None",
+    "description": "Learn HTML, CSS, JavaScript and the fundamentals of building websites."
+  },
+  {
+    "course_id": 112,
+    "name": "Django Web Development",
+    "category": "Web Development",
+    "level": "Intermediate",
+    "duration": "8 weeks",
+    "prerequisites": "Basic Python knowledge",
+    "description": "Build web applications using Django, models, views, templates and database integration."
+  },
+  {
+    "course_id": 113,
+    "name": "Cloud Computing Fundamentals",
+    "category": "Cloud Computing",
+    "level": "Beginner",
+    "duration": "6 weeks",
+    "prerequisites": "Basic computer knowledge",
+    "description": "Learn cloud computing concepts, service models, deployment models and cloud infrastructure."
+  },
+  {
+    "course_id": 114,
+    "name": "Generative AI Fundamentals",
+    "category": "Artificial Intelligence",
+    "level": "Beginner",
+    "duration": "5 weeks",
+    "prerequisites": "Basic computer knowledge",
+    "description": "Understand generative AI, large language models, prompt engineering and practical AI applications."
+  },
+  {
+    "course_id": 115,
+    "name": "Natural Language Processing",
+    "category": "Artificial Intelligence",
+    "level": "Advanced",
+    "duration": "9 weeks",
+    "prerequisites": "Python and machine learning fundamentals",
+    "description": "Explore text processing, language models, tokenization, text classification and NLP applications."
+  }]
